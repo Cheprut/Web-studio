@@ -4,6 +4,12 @@
   }
 }
 
+@media(max-width:1200px){
+  .portfolio__grid {
+    justify-content: center;
+  }
+}
+
 @media (max-width: 1024px) {
   form {
     flex-wrap: wrap;
@@ -69,6 +75,25 @@
 @media (max-width:576px) {
   .header__menu{
     gap:15px;
+  }
+  .portfolio__item{
+    width: 100%;
+  }
+
+  .portfolio__block img{
+    width: 100%;
+  }
+
+  .header__menu .active{
+    text-decoration: none;
+  }
+
+  .portfolio{
+    padding-top: 30px;
+  }
+
+  .portfolio_button{
+    flex-wrap: wrap;
   }
   .header__logos{
     font-size: 10px;

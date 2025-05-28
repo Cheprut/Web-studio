@@ -24,3 +24,8 @@ font-family: "Roboto", sans-serif; */
     background-color:var(--color-blue);
     color:var(--color-white);
 }
+
+.btn-gray{
+    width: auto;
+    padding:6px 22px;
+}

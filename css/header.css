@@ -79,6 +79,24 @@
     color: #2196f3;
   }
 
+  .header__portfolio{
+    border-bottom:1px solid #ECECEC;
+    
+
+  }
+  
+
+   .header__menu .active {
+    text-decoration: underline;
+    text-underline-offset: 33px;
+    text-decoration-thickness:4px;
+    text-decoration-color: #2196F3;
+   }
+
+
+
+
+
   
 
   
