@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="a0fde590-da93-464c-a50a-585976db3006" name="donhuan">
+        <fileTransfer rootFolder="/home/cb587765" accessType="SFTP" host="cb587765.ftp.tools" port="22" sshConfigId="5b699687-b588-4657-93ec-0d9747fc1847" sshConfig="cb587765@cb587765.ftp.tools:22 key" keyPair="true">
+          <advancedOptions>
+            <advancedOptions dataProtectionLevel="Private" keepAliveTimeout="0" passiveMode="true" shareSSLContext="true" />
+          </advancedOptions>
+        </fileTransfer>
+      </webServer>
+    </option>
+  </component>
+</project>
